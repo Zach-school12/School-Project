@@ -77,6 +77,23 @@ nav a:focus{
     border-radius: 10px;
     padding: 20px;
     font-size: 15px;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.features-image{
+    flex: 0 0 250px;
+}
+
+.features-image img{
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.features-content{
+    flex: 1;
 }
 
 .slogan{
@@ -99,6 +116,8 @@ nav a:focus{
     position: absolute;
     top: 20px;
     left: 20px;
+    margin-top: 175px;
+    color: #F5EFE6;
 }
 
 .slogan-content{
@@ -125,6 +144,7 @@ nav a:focus{
     border: 2px solid #6F4E37;
     padding: 1rem;
     border-radius: 10px;
+    margin-top: 60px;
 }
 
 .card:first-child{
@@ -149,7 +169,6 @@ img{
 .favorites ul{
     margin: 20px;
 }
-
 
 /*Data page (menu) styles*/
 
