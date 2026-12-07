@@ -34,23 +34,51 @@
             
             
             <form action="#" method="GET" id="information">
-                 <p>
-                    <label for="name">Name</label>
-                    <input type="text" name="name" id="name" 
-                    placeholder="First Last" minlength="2" maxlength="50" required>
-                </p>
-                 <p>
-                    <label for="email">Email</label>
-                    <input type="email" name="email" id="email" 
-                    placeholder="example@example.com"
-                    minlength="7" maxlength="50" required>
-                </p>
-                 <p>
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" name="phone" id="phone" 
-                    placeholder="000-000-0000"
-                    minlength="10" maxlength="10" required>
-                </p>
+                <h2>Order Ahead Form</h2>
+                  <fieldset>
+                    <legend>Your Info</legend>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="time">Pickup Time:</label>
+                        <input type="time" id="time" name="time" required>
+                  </fieldset>
+                
+                  <fieldset>
+                      
+                    <legend>Select Your Items</legend>
+                      
+                      <div class="order"> 
+                          <input type="checkbox" id="smorelatte" name="items" value="S'more latte">
+                          <label for="smorelatte">S'more Latte ($6)</label>
+                          <label for="smorelatte">Qty:</label>
+                          <input type="number" id="qty-slatte" name="qty_slatte" min="1" max="20" value="1">
+                      </div>
+                      
+                      <div class="order"> 
+                          <input type="checkbox" id="pumpkinlatte" name="items" value="Pumpkin Spice Latte">
+                          <label for="pslatte">Pumpkin Spice Latte ($5)</label>
+                          <label for="pslatte">Qty:</label>
+                          <input type="number" id="qty-pslatte" name="qty_pslatte" min="1" max="20" value="1">
+                      </div>
+                      
+                      <div class="order"> 
+                          <input type="checkbox" id="phc" name="items" value="Peppermint Hot Chocolate">
+                          <label for="phc">Peppermint Hot Chocolate ($4)</label>
+                          <label for="phc">Qty:</label>
+                          <input type="number" id="qty-phc" name="qty_phc" min="1" max="20" value="1">
+                      </div>
+
+                      <div class="order"> 
+                          <input type="checkbox" id="pcs" name="items" value="Pina Colada Smoothie">
+                          <label for="pcs">Pina Colada Smoothie ($3)</label>
+                          <label for="pcs">Qty:</label>
+                          <input type="number" id="qty-pcs" name="qty_pcs" min="1" max="20" value="1">
+                      </div>
+                      
+                  </fieldset>
+                
+                
             </main>
 
 
