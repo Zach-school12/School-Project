@@ -270,6 +270,80 @@ input[type="email"]{
 .intro{
     font-size: 16px;
 }
+form{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #6F4E37;
+    margin-top: 20px;
+    font-size: 15px;
+    max-width: 500px;
+}
+
+fieldset{
+    border: 2px solid #6F4E37;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #F5EFE6;
+}
+
+legend{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    background-color: #6F4E37;
+    color: #F5EFE6;
+    padding: 3px 10px;
+    border-radius: 5px;
+}
+
+.order-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    max-width: 400px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="time"],
+form input[type="number"],
+form textarea{
+    border: 2px solid #6F4E37;
+    border-radius: 5px;
+    padding: 5px 8px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+}
+
+form input[type="number"]{
+    width: 60px;
+}
+
+form textarea{
+    width: 100%;
+    margin-top: 5px;
+}
+
+form button{
+    background-color: #6F4E37;
+    color: #F5EFE6;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: #3E2723;
+    color: #FFD580;
+}
 
 /*About page styles*/
 
