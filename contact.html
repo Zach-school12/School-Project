@@ -75,9 +75,70 @@
                           <label for="pcs">Qty:</label>
                           <input type="number" id="qty-pcs" name="qty_pcs" min="1" max="20" value="1">
                       </div>
-                      
+                      <div class="order">
+                            <input type="checkbox" id="mocha" name="items" value="Mocha">
+                            <label for="mocha">Mocha ($5)</label>
+                            <label for="qty-mocha">Qty:</label>
+                            <input type="number" id="qty-mocha" name="qty_mocha" min="1" max="20" value="1">
+                      </div>
+                        
+                      <div class="order">
+                            <input type="checkbox" id="hotchocolate" name="items" value="Hot Chocolate">
+                            <label for="hotchocolate">Hot Chocolate ($3)</label>
+                            <label for="qty-hotchocolate">Qty:</label>
+                            <input type="number" id="qty-hotchocolate" name="qty_hotchocolate" min="1" max="20" value="1">
+                      </div>
+                        
+                      <div class="order">
+                            <input type="checkbox" id="smoothie" name="items" value="Strawberry Banana Smoothie">
+                            <label for="smoothie">Strawberry Banana Smoothie ($4.50)</label>
+                            <label for="qty-smoothie">Qty:</label>
+                            <input type="number" id="qty-smoothie" name="qty_smoothie" min="1" max="20" value="1">
+                      </div>
+                        
+                      <div class="order">
+                            <input type="checkbox" id="lemonade" name="items" value="Lemonade">
+                            <label for="lemonade">Lemonade ($3.50)</label>
+                            <label for="qty-lemonade">Qty:</label>
+                            <input type="number" id="qty-lemonade" name="qty_lemonade" min="1" max="20" value="1">
+                      </div>
+                        
+                      <div class="order">
+                            <input type="checkbox" id="cookie" name="items" value="Chocolate Chip Cookie">
+                            <label for="cookie">Chocolate Chip Cookie ($1.50)</label>
+                            <label for="qty-cookie">Qty:</label>
+                            <input type="number" id="qty-cookie" name="qty_cookie" min="1" max="20" value="1">
+                      </div>
+                        
+                      <div class="order">
+                            <input type="checkbox" id="croissant" name="items" value="Chocolate Croissant">
+                            <label for="croissant">Chocolate Croissant ($2)</label>
+                            <label for="qty-croissant">Qty:</label>
+                            <input type="number" id="qty-croissant" name="qty_croissant" min="1" max="20" value="1">
+                      </div>
+                        
+                       <div class="order">
+                            <input type="checkbox" id="muffin" name="items" value="Blueberry Muffin">
+                            <label for="muffin">Blueberry Muffin ($2.50)</label>
+                            <label for="qty-muffin">Qty:</label>
+                            <input type="number" id="qty-muffin" name="qty_muffin" min="1" max="20" value="1">
+                       </div>
+                        
+                       <div class="order">
+                            <input type="checkbox" id="cinnamonroll" name="items" value="Cinnamon Roll">
+                            <label for="cinnamonroll">Cinnamon Roll ($6)</label>
+                            <label for="qty-cinnamonroll">Qty:</label>
+                            <input type="number" id="qty-cinnamonroll" name="qty_cinnamonroll" min="1" max="20" value="1">
+                       </div>
                   </fieldset>
                 
+                  <fieldset>
+                     <legend>Order Notes</legend>
+                     <label for="order-notes">Special requests or allergies:</label><br>
+                     <textarea id="order-notes" name="order_notes" rows="4" cols="40" placeholder="e.g., Oat milk, extra hot, light ice..."></textarea>
+                  </fieldset>
+                <button type="submit">Place Order</button>
+            </form>
                 
             </main>
 
