@@ -30,18 +30,19 @@ h1{
     margin-top: -15px;
 }
 
-a[href^="mailto:"]{
+a[href^="mailto:"]{ /*attribute selector*/
     font-weight: bold;
 }
 
-h2 + section{
+h2 + section{ /*next sibling*/
     margin-top: 10px;
 }
 
-h2 ~ table{
+h2 ~ table{ /* subsequent sibling*/
     margin-top: 15px;
 }
 
+/*header styling - dont change*/
 .site_header{
     background-color: #6F4E37;
     color: #F5EFE6;
@@ -49,7 +50,7 @@ h2 ~ table{
     padding: 15px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: center; /*text align*/
 }
 
 .site_header nav{
@@ -74,16 +75,16 @@ nav a{
     color: #F5EFE6;
     text-decoration: none;
     font-weight: bold;
-    letter-spacing: .05rem;
+    letter-spacing: .05rem; /*letter spacing*/
     font-size: 15px;
 }
 
-nav a:hover{
+nav a:hover{ /*pseudo classes*/
     color: #FFD580;
     text-decoration-line: underline;
 }
 
-nav a:focus{
+nav a:focus{/*pseudo classes*/
     outline: 2px solid white;
 }
 
@@ -106,7 +107,6 @@ nav a:focus{
 .features-image img{
     width: 100%;
     display: block;
-    border-radius: 10px;
 }
 
 .features-content{
@@ -129,8 +129,7 @@ nav a:focus{
     display: block;
 }
 
-
-.wifi{
+.wifi{ /*color with gradient*/
     background-color: rgba(0, 0, 255, 0.379);
     width: 200px;
     color: #F5EFE6;
@@ -141,7 +140,7 @@ nav a:focus{
     float: right;
 }
 
-.slogan-image h2{
+.slogan-image h2{ /* descendant*/
     position: absolute;
     top: 20px;
     left: 20px;
@@ -153,7 +152,7 @@ nav a:focus{
     flex: 1;
 }
 
-.slogan-content p:first-child{
+.slogan-content p:first-child{ /*pseudo classes*/
     font-size: 20px;
 }
 
@@ -242,11 +241,11 @@ img{
     border-radius: 10px;
 }
 
-.highlight::before{
+.highlight::before{ /*psuedo elements*/
     content: "★ ";
 }
 /*Contact page (order ahead) styles*/
-input[type="email"]{
+input[type="email"]{ /*attribute selector*/
     border: 2px solid #6F4E37;
 }
 
@@ -350,12 +349,86 @@ form button:hover{
     background-color: #3E2723;
     color: #FFD580;
 }
-
 /*About page styles*/
 
+.about{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
 
+.about p::first-letter{ /*psuedo element*/
+    font-size: 30px;
+    font-weight: bold;
+    color: #6F4E37;
+}
 
+.about-image{
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+}
 
+.about p{
+    font-size: 18px;
+    line-height: 1.5;
+    flex: 1;
+    margin: 0;
+}
+
+.coffee{
+    background-color: white;
+    padding: 20px;
+    border: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.coffee dt{
+    font-size: 20px;
+    font-weight: bold;
+    color: #6F4E37;
+    margin-top: 5px;
+}
+
+.coffee dd{
+    margin-left: 20px;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    border-left: 3px solid #6F4E37;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+caption{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+thead{
+    background-color: #6F4E37;
+    color: #F5EFE6;
+}
+
+th, td{
+    border: 1px solid #6F4E37;
+    padding: 10px;
+    text-align: center;
+}
+
+.hours-col{
+    background-color: #FFD580;
+}
 
 /*footer styles - dont change*/
 footer{
@@ -365,7 +438,7 @@ footer{
     margin-top: 20px;
 }
 
-footer > address{
+footer > address{ /*child*/
     margin-bottom: 10px;
 }
 
@@ -375,7 +448,7 @@ footer > address{
     bottom: 20px;
     background-color: black;
     color: white;
-    text-decoration: none;
+    text-decoration: none; /*text decoration*/
     font-weight: bold;
     border-radius: 10px;
     padding: 15px;
