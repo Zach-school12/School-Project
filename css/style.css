@@ -430,6 +430,13 @@ th, td{
     background-color: #FFD580;
 }
 
+.map_google{
+    height: 450px;
+    width: 100%;
+    padding:10px 0;
+    border: 4px solid (0,0,0);
+    border-radius: 4px;
+        }
 /*footer styles - dont change*/
 footer{
     background-color: #6F4E37;
