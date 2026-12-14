@@ -431,10 +431,11 @@ th, td{
 }
 
 .map_google{
+    box-sizing: border-box;
     height: 450px;
     width: 100%;
     padding:10px 0;
-    border: 4px solid (0,0,0);
+    border: 4px solid rgb(0,0,0);
     border-radius: 4px;
         }
 /*footer styles - dont change*/
